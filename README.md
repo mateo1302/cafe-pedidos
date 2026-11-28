@@ -1,3 +1,12 @@
+## Equipo y roles del sprint
+
+| Rol | Persona | Programa |
+| --- | --- | --- |
+| Integrador (DevOps) | Mateo Gonzalez (@mateo1302) | HU-R6 |
+| Desarrollador 1 | por asignar | HU-R4 |
+| Desarrollador 2 | por asignar | HU-R5 |
+| QA/PO | por asignar | Pruebas en tests/test_api.py |
+
 # Café La Montaña · API de pedidos
 
 Proyecto de ejemplo de la clase **Automatización de pruebas y despliegue continuo**.
